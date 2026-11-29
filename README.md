@@ -6,11 +6,11 @@ My page is **updating...**
 ### Skill : 
 <ul><li>Front End</li>
   <ul>
-  <li>Html</li>
-  <li>Css</li>
+  <li>Python</li>
   <li>Java Script</li>
-  <li>Bootstrap</li>
-  <li>Tailwind</li>
+  <li>interested...Machine Learning...</li>
+  <!-- <li>Bootstrap</li> -->
+  <!-- <li>Tailwind</li> -->
 </ul>
 </ul>
 <img src="https://github-readme-stats.vercel.app/api?username=ebrahim-ebrahimi&show_icons=true&theme=radical">
