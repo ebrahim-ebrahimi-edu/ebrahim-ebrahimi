@@ -15,8 +15,10 @@ My page is **updating...**
     <ul>
       <li>Python</li>
       <li>JavaScript</li>
+      <li>Git</li>
       <!-- <li>Bootstrap</li> -->
       <!-- <li>Tailwind</li> -->
+      
     </ul>
   </li>
   <li>Machine Learning <em>(coming soon: Deep Learning & Reinforcement Learning...)</em></li>
