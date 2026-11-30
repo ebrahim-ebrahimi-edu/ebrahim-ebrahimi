@@ -18,7 +18,6 @@ My page is **updating...**
       <li>Git</li>
       <!-- <li>Bootstrap</li> -->
       <!-- <li>Tailwind</li> -->
-      
     </ul>
   </li>
   <li>Machine Learning <em>(coming soon: Deep Learning & Reinforcement Learning...)</em></li>
