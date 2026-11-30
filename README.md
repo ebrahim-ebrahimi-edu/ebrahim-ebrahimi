@@ -15,7 +15,7 @@ My page is **updating...**
     <ul>
       <li>Python</li>
       <li>JavaScript</li>
-      <li>Git</li>
+      <li>Git</li><li>DataBase</li>
       <!-- <li>Bootstrap</li> -->
       <!-- <li>Tailwind</li> -->
     </ul>
